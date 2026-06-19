@@ -1,0 +1,6 @@
+{
+  "name": "Elite Sport Nigeria Backend",
+  "description": "Node.js & Express sports content management and live score platform backend for Elite Sport Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

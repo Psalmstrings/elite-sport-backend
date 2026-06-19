@@ -1,0 +1,24 @@
+[
+  {
+    "_id": "user_admin_9999777",
+    "name": "Elite Sport Admin",
+    "email": "admin@elitesport.ng",
+    "password": "$2b$10$C3/LGgj7wxm3OAC5.jbMvO5SDON1usr2KQabsItRvRl3xnS8QKX7i",
+    "role": "admin",
+    "isActive": true,
+    "lastLogin": "2026-06-12T11:43:57.908Z",
+    "createdAt": "2026-06-11T11:05:16.232Z",
+    "updatedAt": "2026-06-12T11:43:57.909Z"
+  },
+  {
+    "_id": "user_editor_8888666",
+    "name": "Main Editor Nigeria",
+    "email": "editor@elitesport.ng",
+    "password": "$2b$10$F3aAtZJPEJmuChkKCaeTtedOoyHZRzKD2hEHOkGlq0tOhU70cMCPi",
+    "role": "editor",
+    "isActive": true,
+    "lastLogin": "2026-06-12T12:46:02.909Z",
+    "createdAt": "2026-06-11T11:05:16.233Z",
+    "updatedAt": "2026-06-12T12:46:02.910Z"
+  }
+]

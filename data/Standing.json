@@ -1,0 +1,67 @@
+[
+  {
+    "_id": "standing_npfl_111",
+    "competition": "comp_npfl_111",
+    "season": "2024/25",
+    "entries": [
+      {
+        "position": 1,
+        "team": "Remo Stars",
+        "played": 12,
+        "won": 8,
+        "drawn": 2,
+        "lost": 2,
+        "goalsFor": 18,
+        "goalsAgainst": 8,
+        "points": 26
+      },
+      {
+        "position": 2,
+        "team": "Rivers United",
+        "played": 12,
+        "won": 7,
+        "drawn": 3,
+        "lost": 2,
+        "goalsFor": 14,
+        "goalsAgainst": 6,
+        "points": 24
+      },
+      {
+        "position": 3,
+        "team": "Enyimba FC",
+        "played": 12,
+        "won": 6,
+        "drawn": 4,
+        "lost": 2,
+        "goalsFor": 16,
+        "goalsAgainst": 10,
+        "points": 22
+      },
+      {
+        "position": 4,
+        "team": "Kano Pillars",
+        "played": 12,
+        "won": 5,
+        "drawn": 3,
+        "lost": 4,
+        "goalsFor": 15,
+        "goalsAgainst": 13,
+        "points": 18
+      },
+      {
+        "position": 5,
+        "team": "Plateau United",
+        "played": 12,
+        "won": 5,
+        "drawn": 2,
+        "lost": 5,
+        "goalsFor": 12,
+        "goalsAgainst": 11,
+        "points": 17
+      }
+    ],
+    "updatedBy": "user_admin_9999777",
+    "createdAt": "2026-06-11T11:05:16.237Z",
+    "updatedAt": "2026-06-11T11:05:16.237Z"
+  }
+]

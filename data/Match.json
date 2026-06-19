@@ -1,0 +1,117 @@
+[
+  {
+    "_id": "match_001",
+    "competition": "comp_npfl_111",
+    "homeTeam": {
+      "name": "Remo Stars",
+      "badge": "⚽",
+      "score": 1
+    },
+    "awayTeam": {
+      "name": "Rivers United",
+      "badge": "🔥",
+      "score": 0
+    },
+    "status": "live",
+    "matchDate": "2026-06-11T11:05:16.237Z",
+    "venue": "Remo Stars Stadium, Shagamu",
+    "minute": 65,
+    "label": "NPFL Derby Clash",
+    "isFeatured": true,
+    "createdBy": "user_editor_8888666",
+    "createdAt": "2026-06-11T11:05:16.237Z",
+    "updatedAt": "2026-06-11T11:05:16.237Z"
+  },
+  {
+    "_id": "match_002",
+    "competition": "comp_npfl_111",
+    "homeTeam": {
+      "name": "Enyimba FC",
+      "badge": "🐘",
+      "score": null
+    },
+    "awayTeam": {
+      "name": "Kano Pillars",
+      "badge": "⭐",
+      "score": null
+    },
+    "status": "scheduled",
+    "matchDate": "2026-06-12T11:05:16.238Z",
+    "venue": "Enyimba International Stadium, Aba",
+    "minute": 0,
+    "label": "Super Sunday Rivalry",
+    "isFeatured": false,
+    "createdBy": "user_editor_8888666",
+    "createdAt": "2026-06-11T11:05:16.238Z",
+    "updatedAt": "2026-06-11T11:05:16.238Z"
+  },
+  {
+    "_id": "match_003",
+    "competition": "comp_wcq_222",
+    "homeTeam": {
+      "name": "Nigeria",
+      "badge": "🇳🇬",
+      "score": null
+    },
+    "awayTeam": {
+      "name": "South Africa",
+      "badge": "🇿🇦",
+      "score": null
+    },
+    "status": "scheduled",
+    "matchDate": "2026-06-15T11:05:16.238Z",
+    "venue": "Godswill Akpabio Stadium, Uyo",
+    "minute": 0,
+    "label": "AFCON Rematch",
+    "isFeatured": false,
+    "createdBy": "user_editor_8888666",
+    "createdAt": "2026-06-11T11:05:16.239Z",
+    "updatedAt": "2026-06-11T11:05:16.239Z"
+  },
+  {
+    "_id": "match_004",
+    "competition": "comp_npfl_111",
+    "homeTeam": {
+      "name": "Enugu Rangers",
+      "badge": "🏹",
+      "score": 2
+    },
+    "awayTeam": {
+      "name": "Shooting Stars",
+      "badge": "💫",
+      "score": 2
+    },
+    "status": "fulltime",
+    "matchDate": "2026-06-10T11:05:16.239Z",
+    "venue": "Nnamdi Azikiwe Stadium, Enugu",
+    "minute": 90,
+    "label": "Traditional Derby",
+    "isFeatured": false,
+    "createdBy": "user_editor_8888666",
+    "createdAt": "2026-06-11T11:05:16.239Z",
+    "updatedAt": "2026-06-11T11:05:16.239Z"
+  },
+  {
+    "_id": "match_005",
+    "competition": "comp_wcq_222",
+    "homeTeam": {
+      "name": "Benin",
+      "badge": "🇧🇯",
+      "score": null
+    },
+    "awayTeam": {
+      "name": "Nigeria",
+      "badge": "🇳🇬",
+      "score": null
+    },
+    "status": "scheduled",
+    "matchDate": "2026-06-17T11:05:16.239Z",
+    "venue": "Stade de l'Amitié, Cotonou",
+    "minute": 0,
+    "label": "World Cup Qualifier Row",
+    "isFeatured": false,
+    "createdBy": "user_editor_8888666",
+    "createdAt": "2026-06-11T11:05:16.240Z",
+    "updatedAt": "2026-06-11T11:05:16.240Z"
+  }
+]

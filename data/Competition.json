@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "comp_npfl_111",
+    "name": "NPFL 2024/25",
+    "type": "league",
+    "country": "Nigeria",
+    "season": "2024/25",
+    "logo": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=150",
+    "isActive": true,
+    "createdBy": "user_admin_9999777",
+    "createdAt": "2026-06-11T11:05:16.234Z",
+    "updatedAt": "2026-06-11T11:05:16.234Z"
+  },
+  {
+    "_id": "comp_wcq_222",
+    "name": "Super Eagles - WC Qualifiers",
+    "type": "international",
+    "country": "Nigeria",
+    "season": "2026",
+    "logo": "https://images.unsplash.com/photo-1540747737956-378724044453?w=150",
+    "isActive": true,
+    "createdBy": "user_admin_9999777",
+    "createdAt": "2026-06-11T11:05:16.235Z",
+    "updatedAt": "2026-06-11T11:05:16.235Z"
+  },
+  {
+    "_id": "comp_chan_333",
+    "name": "CHAN Qualifiers",
+    "type": "cup",
+    "country": "Nigeria",
+    "season": "2025",
+    "logo": "https://images.unsplash.com/photo-1518063319789-7217e6706b04?w=150",
+    "isActive": true,
+    "createdBy": "user_admin_9999777",
+    "createdAt": "2026-06-11T11:05:16.236Z",
+    "updatedAt": "2026-06-11T11:05:16.236Z"
+  }
+]
